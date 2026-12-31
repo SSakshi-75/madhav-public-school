@@ -1,137 +1,146 @@
-(function ($) {
-    "use strict";
-    
-    // Initiate the wowjs
-    new WOW().init();
-    
-    
-    // Back to top button
-    $(window).scroll(function () {
-        if ($(this).scrollTop() > 200) {
-            $('.back-to-top').fadeIn('slow');
-        } else {
-            $('.back-to-top').fadeOut('slow');
+// Madhav Public School - Lightweight Site Scripts
+(function () {
+    'use strict';
+
+    // Reusable carousel helper (Hero, Why Choose Us, Testimonials)
+    function initCarousel(itemSelector, dotSelector, intervalMs, useClassToggle) {
+        var items = document.querySelectorAll(itemSelector);
+        var dots = document.querySelectorAll(dotSelector);
+        if (!items.length) return;
+
+        var index = 0;
+        function show(nextIndex) {
+            index = (nextIndex + items.length) % items.length;
+            items.forEach(function (el, i) {
+                if (useClassToggle) {
+                    el.classList.toggle('active', i === index);
+                } else {
+                    el.style.display = (i === index) ? '' : 'none';
+                }
+            });
+            dots.forEach(function (dot, i) {
+                dot.classList.toggle('active', i === index);
+            });
         }
-    });
-    $('.back-to-top').click(function () {
-        $('html, body').animate({scrollTop: 0}, 1500, 'easeInOutExpo');
-        return false;
-    });
-    
-    
-    // Sticky Navbar
-    $(window).scroll(function () {
-        if ($(this).scrollTop() > 90) {
-            $('.nav-bar').addClass('nav-sticky');
-            $('.carousel, .page-header').css("margin-top", "73px");
-        } else {
-            $('.nav-bar').removeClass('nav-sticky');
-            $('.carousel, .page-header').css("margin-top", "0");
-        }
-    });
-    
-    
-    // Dropdown on mouse hover
-    $(document).ready(function () {
-        function toggleNavbarMethod() {
-            if ($(window).width() > 992) {
-                $('.navbar .dropdown').on('mouseover', function () {
-                    $('.dropdown-toggle', this).trigger('click');
-                }).on('mouseout', function () {
-                    $('.dropdown-toggle', this).trigger('click').blur();
-                });
-            } else {
-                $('.navbar .dropdown').off('mouseover').off('mouseout');
-            }
-        }
-        toggleNavbarMethod();
-        $(window).resize(toggleNavbarMethod);
-    });
-    
-    
-    // jQuery counterUp
-    $('[data-toggle="counter-up"]').counterUp({
-        delay: 10,
-        time: 2000
-    });
-    
-    
-    // Modal Video
-    $(document).ready(function () {
-        var $videoSrc;
-        $('.btn-play').click(function () {
-            $videoSrc = $(this).data("src");
+
+        dots.forEach(function (dot, i) {
+            dot.addEventListener('click', function () { show(i); });
         });
-        console.log($videoSrc);
 
-        $('#videoModal').on('shown.bs.modal', function (e) {
-            $("#video").attr('src', $videoSrc + "?autoplay=1&amp;modestbranding=1&amp;showinfo=0");
-        })
-
-        $('#videoModal').on('hide.bs.modal', function (e) {
-            $("#video").attr('src', $videoSrc);
-        })
-    });
-
-
-    // Testimonial Slider
-    $('.testimonial-slider').slick({
-        infinite: true,
-        autoplay: true,
-        arrows: false,
-        dots: false,
-        slidesToShow: 1,
-        slidesToScroll: 1,
-        asNavFor: '.testimonial-slider-nav'
-    });
-    $('.testimonial-slider-nav').slick({
-        arrows: false,
-        dots: false,
-        focusOnSelect: true,
-        centerMode: true,
-        centerPadding: '22px',
-        slidesToShow: 3,
-        asNavFor: '.testimonial-slider'
-    });
-    $('.testimonial .slider-nav').css({"position": "relative", "height": "160px"});
-    
-    
-    // Blogs carousel
-    $(".related-slider").owlCarousel({
-        autoplay: true,
-        dots: false,
-        loop: true,
-        nav : true,
-        navText : [
-            '<i class="fa fa-angle-left" aria-hidden="true"></i>',
-            '<i class="fa fa-angle-right" aria-hidden="true"></i>'
-        ],
-        responsive: {
-            0:{
-                items:1
-            },
-            576:{
-                items:1
-            },
-            768:{
-                items:2
-            }
+        if (items.length > 1 && intervalMs > 0) {
+            setInterval(function () { show(index + 1); }, intervalMs);
         }
-    });
-    
-    
-    // Portfolio isotope and filter
-    var portfolioIsotope = $('.portfolio-container').isotope({
-        itemSelector: '.portfolio-item',
-        layoutMode: 'fitRows'
-    });
+    }
 
-    $('#portfolio-flters li').on('click', function () {
-        $("#portfolio-flters li").removeClass('filter-active');
-        $(this).addClass('filter-active');
+    // Tabs switcher (Life @ School Gallery / Videos)
+    function initTabs() {
+        var btns = document.querySelectorAll('.mps-tab-btn');
+        var panels = document.querySelectorAll('.mps-tab-panel');
+        if (!btns.length) return;
 
-        portfolioIsotope.isotope({filter: $(this).data('filter')});
+        btns.forEach(function (btn) {
+            btn.addEventListener('click', function () {
+                var target = btn.getAttribute('data-tab');
+                btns.forEach(function (b) { b.classList.toggle('active', b === btn); });
+                panels.forEach(function (p) { p.style.display = (p.id === target) ? '' : 'none'; });
+            });
+        });
+    }
+
+    // Scroll reveal animations
+    function initScrollReveal() {
+        var els = document.querySelectorAll('.mps-animate');
+        if (!els.length) return;
+
+        if (!('IntersectionObserver' in window)) {
+            els.forEach(function (el) { el.classList.add('mps-visible'); });
+            return;
+        }
+
+        var observer = new IntersectionObserver(function (entries) {
+            entries.forEach(function (entry) {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('mps-visible');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.12 });
+
+        els.forEach(function (el) { observer.observe(el); });
+    }
+
+    // Animated stat counters
+    function initCounters() {
+        var counters = document.querySelectorAll('.mps-counter');
+        if (!counters.length || !('IntersectionObserver' in window)) return;
+
+        var observer = new IntersectionObserver(function (entries) {
+            entries.forEach(function (entry) {
+                if (!entry.isIntersecting) return;
+                var el = entry.target;
+                var target = parseInt(el.getAttribute('data-target'), 10) || 0;
+                var suffix = el.getAttribute('data-suffix') || '';
+                var current = 0;
+                var step = Math.max(1, Math.ceil(target / 35));
+
+                var timer = setInterval(function () {
+                    current += step;
+                    if (current >= target) {
+                        el.textContent = target + suffix;
+                        clearInterval(timer);
+                    } else {
+                        el.textContent = current + suffix;
+                    }
+                }, 28);
+
+                observer.unobserve(el);
+            });
+        }, { threshold: 0.3 });
+
+        counters.forEach(function (c) { observer.observe(c); });
+    }
+
+    // Highlight active nav link based on current page
+    function initActiveNav() {
+        var page = (window.location.pathname.split('/').pop() || 'index.aspx').toLowerCase();
+        var links = document.querySelectorAll('.mps-navbar .nav-link, .mps-navbar .dropdown-item');
+        links.forEach(function (link) {
+            var href = (link.getAttribute('href') || '').toLowerCase();
+            link.classList.toggle('active', href === page || (page === 'default.aspx' && href === 'index.aspx'));
+        });
+    }
+
+    // Automatic Admission Popup Modal on Home page
+    function initAdmissionModal() {
+        var modal = document.getElementById('mpsAdmissionModal');
+        var closeBtn = document.getElementById('mpsModalClose');
+        if (!modal) return;
+
+        setTimeout(function () {
+            modal.classList.add('show');
+        }, 400);
+
+        if (closeBtn) {
+            closeBtn.addEventListener('click', function () {
+                modal.classList.remove('show');
+            });
+        }
+
+        modal.addEventListener('click', function (e) {
+            if (e.target === modal) {
+                modal.classList.remove('show');
+            }
+        });
+    }
+
+    document.addEventListener('DOMContentLoaded', function () {
+        initCarousel('.mps-hero-slide', '.mps-hero-dot', 5000, true);
+        initCarousel('.mps-why-page', '.mps-why-dot', 5500, false);
+        initCarousel('.mps-test-slide', '.mps-test-dot', 6000, false);
+        initTabs();
+        initScrollReveal();
+        initCounters();
+        initActiveNav();
+        initAdmissionModal();
     });
-    
-})(jQuery);
-
+})();

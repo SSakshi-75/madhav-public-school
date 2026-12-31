@@ -1,768 +1,464 @@
-<%@ Page Title="Nisha Welfare Society | Together, We Can Create a Better Tomorrow" Language="C#" MasterPageFile="~/MasterPage.master" AutoEventWireup="true" CodeFile="Default.aspx.cs" Inherits="_Default" %>
-
-<asp:Content ID="HeadContent" ContentPlaceHolderID="head" runat="server">
-    <!-- Meta details -->
-    <meta name="description" content="Nisha Welfare Society is a grassroots NGO dedicated to child education, healthcare outreach, women empowerment, and sustainable community welfare." />
+﻿<%@ Page Title="" Language="C#" MasterPageFile="~/MasterPage.master" AutoEventWireup="true" CodeFile="Default.aspx.cs" Inherits="_Default" %>
+<asp:Content ID="ContentTitle" ContentPlaceHolderID="TitleContent" runat="server">Madhav Public School &#8211; Play, Explore, Learn</asp:Content>
+<asp:Content ID="ContentHead" ContentPlaceHolderID="HeadContent" runat="server">
 </asp:Content>
 
-<asp:Content ID="BodyContent" ContentPlaceHolderID="ContentPlaceHolder1" runat="server">
+<asp:Content ID="ContentMain" ContentPlaceHolderID="MainContent" runat="server">
+    <!-- 1. Hero Slider (9 Slides + Vertical Dots + Branch Badge + Apply Now) -->
+    <section class="mps-hero-slider">
+        <div class="mps-hero-slide active"><img src="images/topper-slide-1.jpg" alt="Madhav Public School Topper Slide" /></div>
+        <div class="mps-hero-slide"><img src="images/WhatsApp-Image-2026-04-10-at-21.01.47-1-1-scaled.jpeg" alt="Madhav Public School Campus" /></div>
+        <div class="mps-hero-slide"><img src="images/slider-11.jpeg" alt="Madhav Public School Classroom" /></div>
+        <div class="mps-hero-slide"><img src="images/slider-2.jpeg" alt="Madhav Public School Students" /></div>
+        <div class="mps-hero-slide"><img src="images/slider-3.jpeg" alt="Madhav Public School Activities" /></div>
+        <div class="mps-hero-slide"><img src="images/slider-4.jpeg" alt="Madhav Public School Learning" /></div>
+        <div class="mps-hero-slide"><img src="images/slider-5.jpeg" alt="Madhav Public School Events" /></div>
+        <div class="mps-hero-slide"><img src="images/slider-6.jpeg" alt="Madhav Public School Cultural" /></div>
+        <div class="mps-hero-slide"><img src="images/slider-7.jpeg" alt="Madhav Public School Sports" /></div>
 
-    <!-- =========================================================================
-         SECTION 1: HERO (CINEMATIC)
-         ========================================================================= -->
-    <section class="hero-cinematic">
+        <div class="mps-hero-overlay">
+            <div class="mps-branch-badge">New Branch Open</div>
+            <div class="mps-hero-subtitle">
+                Admission open for 2027-28 session<br />
+                Senduli Benduli, Kajakpur Road, Gorakhpur
+            </div>
+            <a href="Admission.aspx" class="mps-btn-red">Click Here <i class="fa-solid fa-chevron-right"></i></a>
+        </div>
+
+        <div class="mps-hero-apply-wrap">
+            <a href="Admission.aspx" class="mps-btn-red">APPLY NOW <i class="fa-solid fa-chevron-right"></i></a>
+        </div>
+
+        <div class="mps-hero-dots" aria-label="Slider Navigation">
+            <button type="button" class="mps-hero-dot active" aria-label="Slide 1"></button>
+            <button type="button" class="mps-hero-dot" aria-label="Slide 2"></button>
+            <button type="button" class="mps-hero-dot" aria-label="Slide 3"></button>
+            <button type="button" class="mps-hero-dot" aria-label="Slide 4"></button>
+            <button type="button" class="mps-hero-dot" aria-label="Slide 5"></button>
+            <button type="button" class="mps-hero-dot" aria-label="Slide 6"></button>
+            <button type="button" class="mps-hero-dot" aria-label="Slide 7"></button>
+            <button type="button" class="mps-hero-dot" aria-label="Slide 8"></button>
+            <button type="button" class="mps-hero-dot" aria-label="Slide 9"></button>
+        </div>
+    </section>
+
+    <!-- 2. Slogan Quote Section -->
+    <section class="mps-slogan-section">
+        <div class="container">
+            <div class="mps-slogan-box mps-animate" data-anim="slideInUp">
+                <div class="mps-quote-mark">&ldquo;</div>
+                <h3 class="mps-slogan-title">
+                    With the slogan <br />
+                    <span>&#8220;Service before Self&#8221;</span> <br />
+                    Madhav Public School<br />
+                    has spent the last 15 years providing educational services to the community.
+                </h3>
+                <div class="mps-slogan-sub">Madhav Public School</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Our Toppers Section -->
+    <section class="mps-toppers-section">
+        <div class="container">
+            <h2 class="mps-section-heading mps-animate" data-anim="fadeInUp">Our Toppers</h2>
+            <img src="images/WhatsApp-Image-2026-04-16-at-11.43.34.jpg" alt="Madhav Public School Toppers" class="mps-topper-poster mps-animate" data-anim="zoomIn" />
+
+            <div class="row g-4 justify-content-center">
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                    <div class="mps-topper-card mps-animate" data-anim="fadeInUp">
+                        <img src="images/WhatsApp-Image-2026-04-16-at-11.33.58.jpeg" alt="Krishna Gupta" />
+                        <h5>Krishna Gupta</h5>
+                        <p>Class X<br />Percentage : 98%</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                    <div class="mps-topper-card mps-animate" data-anim="fadeInUp">
+                        <img src="images/c0c46af1-e05b-44e0-87a8-a761d843a68b.jpeg" alt="Ramapati tripathi" />
+                        <h5>Ramapati tripathi</h5>
+                        <p>Class X<br />Percentage : 94%</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                    <div class="mps-topper-card mps-animate" data-anim="fadeInUp">
+                        <img src="images/WhatsApp-Image-2026-04-16-at-11.33.59.jpeg" alt="Shagun Pandey" />
+                        <h5>Shagun Pandey</h5>
+                        <p>Class X<br />Percentage : 90%</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                    <div class="mps-topper-card mps-animate" data-anim="fadeInUp">
+                        <img src="images/WhatsApp-Image-2026-04-16-at-11.33.59-1.jpeg" alt="Aditi Yadav" />
+                        <h5>Aditi Yadav</h5>
+                        <p>Class X<br />Percentage : 92%</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                    <div class="mps-topper-card mps-animate" data-anim="fadeInUp">
+                        <img src="images/WhatsApp-Image-2026-04-16-at-11.33.59-2.jpeg" alt="Sagun Singh" />
+                        <h5>Sagun Singh</h5>
+                        <p>Class XII<br />Percentage : 97%</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                    <div class="mps-topper-card mps-animate" data-anim="fadeInUp">
+                        <img src="images/WhatsApp-Image-2026-04-16-at-11.33.59-3.jpeg" alt="Gaurav Verma" />
+                        <h5>Gaurav Verma</h5>
+                        <p>Class XII<br />Percentage : 89%</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. About Madhav Public School (Dark Section) -->
+    <section class="mps-about-dark">
+        <div class="container">
+            <h2 class="mps-animate" data-anim="fadeInUp">About Madhav Public School</h2>
+            <p class="mps-animate" data-anim="fadeInUp">
+                Our institution is dedicated to offering a comprehensive learning journey that commences from early childhood development and continues through the K-12 curriculum. Madhav Public School is dedicated to delivering top-notch education to a diverse student body while maintaining high standards of excellence.
+            </p>
+            <p class="mps-animate" data-anim="fadeInUp">
+                Madhav Public School emphasizes intellectual, emotional, social, and physical development, integrating innovative teaching methods, values-based learning, and extracurricular activities to create a well-rounded learning environment for lifelong success.
+            </p>
+            <a href="https://www.youtube.com/watch?v=PuB25Wc64JU" target="_blank" rel="noopener noreferrer" class="mps-watch-link">WATCH VIDEO</a>
+        </div>
+    </section>
+
+    <!-- 5. Why Choose Madhav Public School -->
+    <section class="mps-why-section">
+        <div class="container mps-why-header">
+            <div class="row align-items-center g-4">
+                <div class="col-lg-6">
+                    <h2 class="mps-why-title mps-animate" data-anim="fadeInLeft">Why Choose Madhav Public School</h2>
+                </div>
+                <div class="col-lg-6">
+                    <p class="mb-0 mps-animate" data-anim="fadeInRight">
+                        Choose Madhav Public School for its unwavering commitment to academic excellence and holistic development.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <div class="mps-why-carousel-wrap">
+            <div class="container">
+                <!-- Page 1 -->
+                <div class="row g-4 mps-why-page">
+                    <div class="col-md-4">
+                        <div class="mps-why-card">
+                            <img src="images/WhatsApp-Image-2025-03-28-at-21.40.18-1-768x711.jpeg" alt="Experienced &amp; Dedicated Faculty" />
+                            <div class="mps-why-card-body">
+                                <h5>Experienced &amp; Dedicated Faculty</h5>
+                                <p>Our highly qualified teachers provide personalized guidance, fostering curiosity, critical thinking, and a lifelong love for learning.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="mps-why-card">
+                            <img src="images/WhatsApp-Image-2024-06-27-at-10.41.26-AM-768x576.jpeg" alt="Academics" />
+                            <div class="mps-why-card-body">
+                                <h5>Academics</h5>
+                                <p>We follow a comprehensive CBSE curriculum focused on conceptual clarity, innovation, and academic excellence across all streams.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="mps-why-card">
+                            <img src="images/WhatsApp-Image-2025-01-22-at-13.36.45_0ddd6b5a-768x432.jpg" alt="Holistic Development" />
+                            <div class="mps-why-card-body">
+                                <h5>Holistic Development</h5>
+                                <p>Equal emphasis on sports, arts, cultural programs, and co-curricular activities to nurture well-rounded confident individuals.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Page 2 -->
+                <div class="row g-4 mps-why-page" style="display: none;">
+                    <div class="col-md-4">
+                        <div class="mps-why-card">
+                            <img src="images/parental-involvement-768x512.jpg" alt="Parental Involvement" />
+                            <div class="mps-why-card-body">
+                                <h5>Parental Involvement</h5>
+                                <p>Regular parent-teacher interactions and transparent communication to build a strong partnership in your child&#8217;s growth.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="mps-why-card">
+                            <img src="images/slider-3-768x512.jpeg" alt="Innovative Learning Methods" />
+                            <div class="mps-why-card-body">
+                                <h5>Innovative Learning Methods</h5>
+                                <p>Smart classrooms, well-equipped science &amp; computer labs, and activity-based learning to spark creativity and inquiry.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="mps-why-card">
+                            <img src="images/5ab7ebf1-258c-4935-97db-bd507dbe996d-768x576.jpeg" alt="Strong Focus on Moral &amp; Ethical Values" />
+                            <div class="mps-why-card-body">
+                                <h5>Strong Focus on Moral &amp; Ethical Values</h5>
+                                <p>Instilling discipline, empathy, respect, and integrity under our guiding motto &#8220;Service before Self&#8221;.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Page 3 -->
+                <div class="row g-4 mps-why-page justify-content-center" style="display: none;">
+                    <div class="col-md-4">
+                        <div class="mps-why-card">
+                            <img src="images/WhatsApp-Image-2025-03-28-at-21.40.21-1-1024x576.jpeg" alt="Individual Attention &amp; Mentorship" />
+                            <div class="mps-why-card-body">
+                                <h5>Individual Attention &amp; Mentorship</h5>
+                                <p>Supportive student-teacher ratios ensure every learner receives personal mentorship to reach their fullest potential.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mps-dots">
+                    <button type="button" class="mps-dot-btn mps-why-dot active" aria-label="Page 1"></button>
+                    <button type="button" class="mps-dot-btn mps-why-dot" aria-label="Page 2"></button>
+                    <button type="button" class="mps-dot-btn mps-why-dot" aria-label="Page 3"></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. Blue Admission CTA Strip -->
+    <section class="mps-blue-strip">
+        <div class="container">
+            <h4>For admissions, connect with us <a href="tel:+917617013903">+91-7617013903</a>, <a href="tel:+919956055328">+91-9956055328</a></h4>
+        </div>
+    </section>
+
+    <!-- 7. "Where Learning Meets Leadership" Section -->
+    <section class="mps-leadership-section">
         <div class="container">
             <div class="row align-items-center g-5">
-                <div class="col-lg-6">
-                    <div class="badge-nisha-pill accent mb-3">
-                        <i class="bi bi-heart-pulse-fill"></i> Grassroots Non-Profit Movement
-                    </div>
-                    <h1 class="hero-headline">
-                        Together, We Can <br />
-                        <span class="highlight-green">Create a Better</span> <br />
-                        <span class="highlight-orange font-serif">Tomorrow.</span>
-                    </h1>
-                    <p class="hero-subtext">
-                        Nisha Welfare Society empowers marginalized children, uplifts underprivileged women, and restores community resilience through education, healthcare, and sustainable livelihood programs.
+                <div class="col-lg-6 mps-animate" data-anim="fadeInLeft">
+                    <div class="mps-eyebrow">A Place Where Smiles and Learning Grow</div>
+                    <h2 class="mps-leadership-title">&#8220;Where Learning Meets Leadership&#8221;</h2>
+                    <p class="mb-4">
+                        At Madhav Public School, we foster a nurturing environment where every child can thrive academically and emotionally. Our dedicated educators and vibrant community ensure a joyful and enriching learning experience for all students.
                     </p>
-                    <div class="d-flex flex-wrap gap-3 align-items-center justify-content-center justify-content-lg-start">
-                        <a href="OurWork.aspx" class="btn-nisha-primary">
-                            <span>Explore Our Work</span>
-                            <i class="bi bi-arrow-right"></i>
-                        </a>
-                        <a href="Donate.aspx" class="btn-nisha-accent">
-                            <i class="bi bi-heart-fill"></i>
-                            <span>Donate Now</span>
-                        </a>
-                    </div>
-                    <div class="d-flex align-items-center gap-4 mt-4 pt-2 text-muted small justify-content-center justify-content-lg-start">
-                        <div class="d-flex align-items-center gap-2">
-                            <i class="bi bi-shield-check text-success fs-5"></i>
-                            <span>100% Transparency</span>
-                        </div>
-                        <div class="d-flex align-items-center gap-2">
-                            <i class="bi bi-people-fill text-warning fs-5"></i>
-                            <span>Community Driven</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="col-lg-6">
-                    <div class="hero-visual-wrap animate-fade-up is-visible">
-                        <img src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?auto=format&fit=crop&w=1200&q=80" 
-                             alt="Happy children supported by Nisha Welfare Society" 
-                             class="hero-main-img" />
-                        
-                        <!-- Floating Highlight Card -->
-                        <div class="hero-float-card">
-                            <div class="hero-float-icon">
-                                <i class="bi bi-mortarboard-fill"></i>
-                            </div>
-                            <div>
-                                <h6 class="mb-0 fw-bold">Educate Every Child</h6>
-                                <small class="text-muted">Learning centers open daily across 15+ villages</small>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- =========================================================================
-         SECTION 2: ABOUT NISHA WELFARE SOCIETY (EDITORIAL SPLIT)
-         ========================================================================= -->
-    <section class="section-padding bg-white">
-        <div class="container">
-            <div class="row align-items-center g-5">
-                <div class="col-lg-6">
-                    <div class="position-relative pe-lg-4">
-                        <img src="https://images.unsplash.com/photo-1542810634-71277d95dcbb?auto=format&fit=crop&w=1000&q=80" 
-                             alt="Nisha Welfare Society grassroots volunteers at work" 
-                             class="rounded-4 shadow-lg w-100 object-fit-cover" 
-                             style="height: 480px;" />
-                    </div>
-                </div>
-
-                <div class="col-lg-6">
-                    <div class="badge-nisha-pill">Who We Are</div>
-                    <h2 class="section-title mb-4">
-                        A Dedicated Mission for <span class="text-success">Human Dignity</span> & Social Equity
-                    </h2>
-                    <p class="lead">
-                        Nisha Welfare Society was founded with a singular conviction: lasting transformation begins when local communities are provided with education, health resources, and self-reliance tools.
-                    </p>
-                    <p>
-                        Through our grassroots teams and volunteers, we work relentlessly at the ground level — setting up supplementary learning centers for first-generation learners, organizing free medical checkups in remote hamlets, and running vocational sewing and vocational training programs for rural women.
-                    </p>
-                    
-                    <div class="row g-3 my-4">
-                        <div class="col-sm-6">
-                            <div class="d-flex align-items-start gap-3 p-3 rounded-3 bg-cream">
-                                <i class="bi bi-compass-fill fs-3 text-success"></i>
-                                <div>
-                                    <h6 class="fw-bold mb-1">Our Mission</h6>
-                                    <small class="text-muted">To bridge inequality through accessible education, preventative health, and dignified livelihoods.</small>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="col-sm-6">
-                            <div class="d-flex align-items-start gap-3 p-3 rounded-3 bg-cream">
-                                <i class="bi bi-eye-fill fs-3 text-warning"></i>
-                                <div>
-                                    <h6 class="fw-bold mb-1">Our Vision</h6>
-                                    <small class="text-muted">A fair society where every child dreams freely and every family thrives with self-respect.</small>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <a href="About.aspx" class="btn-nisha-outline">
-                        <span>Learn More About Us</span>
-                        <i class="bi bi-arrow-right"></i>
-                    </a>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- =========================================================================
-         SECTION 3: OUR FOCUS AREAS (PROGRAMME CARDS)
-         ========================================================================= -->
-    <section class="section-padding bg-cream">
-        <div class="container">
-            <div class="section-header text-center">
-                <div class="badge-nisha-pill">Core Focus Areas</div>
-                <h2 class="section-title">Programmes That Drive Meaningful Change</h2>
-                <p class="section-subtitle">
-                    Our interventions target key pillars of holistic community development, ensuring comprehensive support from childhood to elder care.
-                </p>
-            </div>
-
-            <div class="row g-4">
-                <!-- Card 1: Education -->
-                <div class="col-lg-4 col-md-6">
-                    <div class="nisha-card">
-                        <div class="nisha-card-img-wrap">
-                            <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=800&q=80" alt="Child Education" />
-                            <span class="nisha-card-badge">Pillar 01</span>
-                        </div>
-                        <div class="nisha-card-body">
-                            <div class="feature-icon-box">
-                                <i class="bi bi-book-half"></i>
-                            </div>
-                            <h4 class="nisha-card-title"><a href="OurWork.aspx#education">Education & Child Welfare</a></h4>
-                            <p class="nisha-card-text">
-                                Free tuition, school kits, digital literacy, and nutrition programs designed to eliminate dropout rates among rural children.
-                            </p>
-                            <div class="nisha-card-footer">
-                                <a href="OurWork.aspx#education" class="fw-bold text-success d-inline-flex align-items-center gap-1">
-                                    <span>Explore More</span> <i class="bi bi-arrow-right"></i>
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Card 2: Health -->
-                <div class="col-lg-4 col-md-6">
-                    <div class="nisha-card">
-                        <div class="nisha-card-img-wrap">
-                            <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=800&q=80" alt="Health & Wellbeing" />
-                            <span class="nisha-card-badge">Pillar 02</span>
-                        </div>
-                        <div class="nisha-card-body">
-                            <div class="feature-icon-box">
-                                <i class="bi bi-heart-pulse"></i>
-                            </div>
-                            <h4 class="nisha-card-title"><a href="OurWork.aspx#health">Health & Wellbeing</a></h4>
-                            <p class="nisha-card-text">
-                                Mobile medical camps, free essential medicines, maternal health workshops, and vision screenings for underserved families.
-                            </p>
-                            <div class="nisha-card-footer">
-                                <a href="OurWork.aspx#health" class="fw-bold text-success d-inline-flex align-items-center gap-1">
-                                    <span>Explore More</span> <i class="bi bi-arrow-right"></i>
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Card 3: Women Empowerment -->
-                <div class="col-lg-4 col-md-6">
-                    <div class="nisha-card">
-                        <div class="nisha-card-img-wrap">
-                            <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=800&q=80" alt="Women Empowerment" />
-                            <span class="nisha-card-badge">Pillar 03</span>
-                        </div>
-                        <div class="nisha-card-body">
-                            <div class="feature-icon-box">
-                                <i class="bi bi-person-hearts"></i>
-                            </div>
-                            <h4 class="nisha-card-title"><a href="OurWork.aspx#women">Women Empowerment</a></h4>
-                            <p class="nisha-card-text">
-                                Vocational tailoring centers, micro-enterprise training, and financial literacy circles helping women attain self-sufficiency.
-                            </p>
-                            <div class="nisha-card-footer">
-                                <a href="OurWork.aspx#women" class="fw-bold text-success d-inline-flex align-items-center gap-1">
-                                    <span>Explore More</span> <i class="bi bi-arrow-right"></i>
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Card 4: Community Development -->
-                <div class="col-lg-4 col-md-6">
-                    <div class="nisha-card">
-                        <div class="nisha-card-img-wrap">
-                            <img src="https://images.unsplash.com/photo-1593113598332-cd288d649433?auto=format&fit=crop&w=800&q=80" alt="Community Development" />
-                            <span class="nisha-card-badge">Pillar 04</span>
-                        </div>
-                        <div class="nisha-card-body">
-                            <div class="feature-icon-box">
-                                <i class="bi bi-houses-fill"></i>
-                            </div>
-                            <h4 class="nisha-card-title"><a href="OurWork.aspx#community">Community Development</a></h4>
-                            <p class="nisha-card-text">
-                                Clean drinking water borewells, solar illumination for village pathways, and community hygiene sanitation initiatives.
-                            </p>
-                            <div class="nisha-card-footer">
-                                <a href="OurWork.aspx#community" class="fw-bold text-success d-inline-flex align-items-center gap-1">
-                                    <span>Explore More</span> <i class="bi bi-arrow-right"></i>
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Card 5: Environment & Awareness -->
-                <div class="col-lg-4 col-md-6">
-                    <div class="nisha-card">
-                        <div class="nisha-card-img-wrap">
-                            <img src="https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?auto=format&fit=crop&w=800&q=80" alt="Environment & Plantation" />
-                            <span class="nisha-card-badge">Pillar 05</span>
-                        </div>
-                        <div class="nisha-card-body">
-                            <div class="feature-icon-box">
-                                <i class="bi bi-tree-fill"></i>
-                            </div>
-                            <h4 class="nisha-card-title"><a href="OurWork.aspx#environment">Environment & Awareness</a></h4>
-                            <p class="nisha-card-text">
-                                Native tree sapling drives, plastic reduction workshops, and eco-friendly waste management training in schools.
-                            </p>
-                            <div class="nisha-card-footer">
-                                <a href="OurWork.aspx#environment" class="fw-bold text-success d-inline-flex align-items-center gap-1">
-                                    <span>Explore More</span> <i class="bi bi-arrow-right"></i>
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Card 6: Social Relief -->
-                <div class="col-lg-4 col-md-6">
-                    <div class="nisha-card">
-                        <div class="nisha-card-img-wrap">
-                            <img src="https://images.unsplash.com/photo-1469571486292-0ba58a3f068b?auto=format&fit=crop&w=800&q=80" alt="Social Support & Relief" />
-                            <span class="nisha-card-badge">Pillar 06</span>
-                        </div>
-                        <div class="nisha-card-body">
-                            <div class="feature-icon-box">
-                                <i class="bi bi-life-preserver"></i>
-                            </div>
-                            <h4 class="nisha-card-title"><a href="OurWork.aspx#relief">Social Support & Relief</a></h4>
-                            <p class="nisha-card-text">
-                                Emergency dry ration distribution, winter blanket drives, and crisis assistance for elderly and destitute citizens.
-                            </p>
-                            <div class="nisha-card-footer">
-                                <a href="OurWork.aspx#relief" class="fw-bold text-success d-inline-flex align-items-center gap-1">
-                                    <span>Explore More</span> <i class="bi bi-arrow-right"></i>
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- =========================================================================
-         SECTION 4: FEATURED CAMPAIGNS
-         ========================================================================= -->
-    <section class="section-padding bg-white">
-        <div class="container">
-            <div class="d-flex flex-wrap justify-content-between align-items-end mb-5">
-                <div>
-                    <div class="badge-nisha-pill accent">High Priority</div>
-                    <h2 class="section-title">Active Urgent Campaigns</h2>
-                    <p class="section-subtitle mb-0">Direct support initiatives where your immediate contribution makes a palpable difference.</p>
-                </div>
-                <div class="mt-3 mt-md-0">
-                    <a href="Campaigns.aspx" class="btn-nisha-outline">
-                        <span>View All Campaigns</span>
-                        <i class="bi bi-arrow-right"></i>
-                    </a>
-                </div>
-            </div>
-
-            <div class="row g-4">
-                <!-- Campaign 1 -->
-                <div class="col-lg-4 col-md-6">
-                    <div class="nisha-card">
-                        <div class="nisha-card-img-wrap">
-                            <img src="https://images.unsplash.com/photo-1497633762265-9d179a990aa6?auto=format&fit=crop&w=800&q=80" alt="Shiksha Jyoti Campaign" />
-                            <span class="nisha-card-badge status-ongoing">Ongoing</span>
-                        </div>
-                        <div class="nisha-card-body">
-                            <span class="small text-muted fw-semibold mb-1 d-block"><i class="bi bi-tag me-1"></i>Education</span>
-                            <h4 class="nisha-card-title"><a href="CampaignDetails.aspx">Project Shiksha Jyoti</a></h4>
-                            <p class="nisha-card-text">
-                                Providing school bags, books, uniforms, and remedial tutoring for 500 children from marginalized families.
-                            </p>
-                            <div class="mb-3">
-                                <div class="d-flex justify-content-between small fw-bold mb-1">
-                                    <span>Target: ₹3,50,000</span>
-                                    <span class="text-success">65% Reached</span>
-                                </div>
-                                <div class="progress" style="height: 8px;">
-                                    <div class="progress-bar bg-success" style="width: 65%;"></div>
-                                </div>
-                            </div>
-                            <div class="nisha-card-footer">
-                                <a href="CampaignDetails.aspx" class="btn btn-sm btn-nisha-primary w-100 justify-content-center">
-                                    <span>View Campaign</span>
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Campaign 2 -->
-                <div class="col-lg-4 col-md-6">
-                    <div class="nisha-card">
-                        <div class="nisha-card-img-wrap">
-                            <img src="https://images.unsplash.com/photo-1584515979956-d9f6e5d09982?auto=format&fit=crop&w=800&q=80" alt="Aarogya Gram Health Drive" />
-                            <span class="nisha-card-badge status-ongoing">Ongoing</span>
-                        </div>
-                        <div class="nisha-card-body">
-                            <span class="small text-muted fw-semibold mb-1 d-block"><i class="bi bi-tag me-1"></i>Health Care</span>
-                            <h4 class="nisha-card-title"><a href="CampaignDetails.aspx">Aarogya Gram Health Camps</a></h4>
-                            <p class="nisha-card-text">
-                                Conducting 20 comprehensive village health camps providing free hemoglobin tests, eye exams, and medicine supplies.
-                            </p>
-                            <div class="mb-3">
-                                <div class="d-flex justify-content-between small fw-bold mb-1">
-                                    <span>Target: ₹2,00,000</span>
-                                    <span class="text-success">80% Reached</span>
-                                </div>
-                                <div class="progress" style="height: 8px;">
-                                    <div class="progress-bar bg-success" style="width: 80%;"></div>
-                                </div>
-                            </div>
-                            <div class="nisha-card-footer">
-                                <a href="CampaignDetails.aspx" class="btn btn-sm btn-nisha-primary w-100 justify-content-center">
-                                    <span>View Campaign</span>
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Campaign 3 -->
-                <div class="col-lg-4 col-md-6">
-                    <div class="nisha-card">
-                        <div class="nisha-card-img-wrap">
-                            <img src="https://images.unsplash.com/photo-1534447677768-be436bb09401?auto=format&fit=crop&w=800&q=80" alt="Winter Blanket Drive" />
-                            <span class="nisha-card-badge status-upcoming">Upcoming</span>
-                        </div>
-                        <div class="nisha-card-body">
-                            <span class="small text-muted fw-semibold mb-1 d-block"><i class="bi bi-tag me-1"></i>Winter Relief</span>
-                            <h4 class="nisha-card-title"><a href="CampaignDetails.aspx">Warmth for All Winter Drive</a></h4>
-                            <p class="nisha-card-text">
-                                Distributing 1,500 thick thermal blankets and woolens to pavement dwellers and elderly village seniors before cold peak.
-                            </p>
-                            <div class="mb-3">
-                                <div class="d-flex justify-content-between small fw-bold mb-1">
-                                    <span>Target: ₹1,80,000</span>
-                                    <span class="text-warning">Launching Soon</span>
-                                </div>
-                                <div class="progress" style="height: 8px;">
-                                    <div class="progress-bar bg-warning" style="width: 25%;"></div>
-                                </div>
-                            </div>
-                            <div class="nisha-card-footer">
-                                <a href="CampaignDetails.aspx" class="btn btn-sm btn-nisha-primary w-100 justify-content-center">
-                                    <span>View Campaign</span>
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- =========================================================================
-         SECTION 5: OUR IMPACT (STATISTICS WITH ANIMATED COUNTERS)
-         ========================================================================= -->
-    <section class="impact-section">
-        <div class="container position-relative" style="z-index: 2;">
-            <div class="text-center mb-5">
-                <div class="badge-nisha-pill white-tag">Measuring Real Change</div>
-                <h2 class="display-5 fw-bold text-white mb-2">Our Footprint of Impact</h2>
-                <p class="text-white-50 max-w-600 mx-auto">
-                    Every number represents a restored dignity, a child learning in a classroom, or a mother leading her family forward.
-                </p>
-            </div>
-
-            <div class="row g-0">
-                <div class="col-lg-3 col-6">
-                    <div class="impact-stat-item">
-                        <div class="impact-number">
-                            <span class="counter-val" data-target="15200">0</span><span class="counter-suffix">+</span>
-                        </div>
-                        <div class="impact-label">Lives Touched</div>
-                        <div class="impact-note">*Estimated community reach</div>
-                    </div>
-                </div>
-
-                <div class="col-lg-3 col-6">
-                    <div class="impact-stat-item">
-                        <div class="impact-number">
-                            <span class="counter-val" data-target="3800">0</span><span class="counter-suffix">+</span>
-                        </div>
-                        <div class="impact-label">Children Educated</div>
-                        <div class="impact-note">*Enrolled in bridge learning</div>
-                    </div>
-                </div>
-
-                <div class="col-lg-3 col-6">
-                    <div class="impact-stat-item">
-                        <div class="impact-number">
-                            <span class="counter-val" data-target="145">0</span><span class="counter-suffix">+</span>
-                        </div>
-                        <div class="impact-label">Health Camps Held</div>
-                        <div class="impact-note">*Across 35 rural clusters</div>
-                    </div>
-                </div>
-
-                <div class="col-lg-3 col-6">
-                    <div class="impact-stat-item">
-                        <div class="impact-number">
-                            <span class="counter-val" data-target="650">0</span><span class="counter-suffix">+</span>
-                        </div>
-                        <div class="impact-label">Active Volunteers</div>
-                        <div class="impact-note">*Passionate youth & professionals</div>
-                    </div>
-                </div>
-            </div>
-
-            <div class="text-center mt-5">
-                <span class="badge bg-white-subtle text-white-50 border border-white-50 rounded-pill px-3 py-2 small">
-                    <i class="bi bi-info-circle me-1"></i> Data figures are representative milestones as Nisha Welfare Society scales its programmes.
-                </span>
-            </div>
-        </div>
-    </section>
-
-    <!-- =========================================================================
-         SECTION 6: OUR RECENT ACTIVITIES (MODERN BENTO PHOTO GRID)
-         ========================================================================= -->
-    <section class="section-padding bg-cream">
-        <div class="container">
-            <div class="d-flex flex-wrap justify-content-between align-items-end mb-5">
-                <div>
-                    <div class="badge-nisha-pill">On Ground Stories</div>
-                    <h2 class="section-title">Moments from Recent Activities</h2>
-                    <p class="section-subtitle mb-0">Glimpses of genuine smiling faces, classroom triumphs, and dedicated community efforts.</p>
-                </div>
-                <div class="mt-3 mt-md-0">
-                    <a href="Gallery.aspx" class="btn-nisha-outline">
-                        <span>Explore Full Gallery</span>
-                        <i class="bi bi-images"></i>
-                    </a>
-                </div>
-            </div>
-
-            <div class="gallery-bento-grid">
-                <!-- Featured Large Item -->
-                <div class="bento-item featured">
-                    <img src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?auto=format&fit=crop&w=1200&q=80" alt="Child smiles at learning center" />
-                    <div class="bento-overlay">
+                    <div class="d-flex flex-wrap align-items-center gap-4 mb-4">
+                        <a href="Contact.aspx" class="mps-btn-red">Enroll your kid</a>
                         <div>
-                            <span class="badge bg-warning text-dark mb-1">Featured Moment</span>
-                            <h5 class="mb-0 fw-bold">First Day of Bridge School in Village Kotla</h5>
+                            <div class="mps-rating-stars">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                            <small class="text-muted">4.9 rating out of 5</small>
                         </div>
                     </div>
-                </div>
-
-                <!-- Bento Item 2 -->
-                <div class="bento-item">
-                    <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=600&q=80" alt="Free Medical Camp" />
-                    <div class="bento-overlay">
-                        <h6 class="mb-0 fw-bold">Rural Diagnostic Health Checkup</h6>
+                    <div class="d-flex align-items-center gap-2 fw-bold text-dark">
+                        <i class="fa-solid fa-phone-volume text-danger fs-5"></i>
+                        <a href="tel:+917617013903" class="text-dark text-decoration-none">+91-7617013903</a>
                     </div>
                 </div>
 
-                <!-- Bento Item 3 -->
-                <div class="bento-item">
-                    <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=600&q=80" alt="Women sewing workshop" />
-                    <div class="bento-overlay">
-                        <h6 class="mb-0 fw-bold">Tailoring Skill Certification</h6>
+                <div class="col-lg-6 mps-animate" data-anim="fadeInRight">
+                    <img src="images/WhatsApp-Image-2025-01-22-at-13.36.43_81a67c94-1024x683.jpg" alt="Madhav Public School Science Lab" class="mps-leadership-img" />
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. Stats Counter Banner -->
+    <section class="mps-stats-section" style="background-image: url('images/WhatsApp-Image-2025-01-22-at-13.36.42_0b63a1c7.jpg');">
+        <div class="container">
+            <div class="row g-4 justify-content-center">
+                <div class="col-lg-3 col-sm-6">
+                    <div class="mps-stat-card mps-animate" data-anim="zoomIn">
+                        <div class="mps-stat-top mps-counter" data-target="10" data-suffix="+">10+</div>
+                        <div class="mps-stat-bottom"><p class="mps-stat-label">Awards</p></div>
                     </div>
                 </div>
-
-                <!-- Bento Item 4 -->
-                <div class="bento-item">
-                    <img src="https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?auto=format&fit=crop&w=600&q=80" alt="Tree planting drive" />
-                    <div class="bento-overlay">
-                        <h6 class="mb-0 fw-bold">Van Mahotsav Sapling Planting</h6>
+                <div class="col-lg-3 col-sm-6">
+                    <div class="mps-stat-card mps-animate" data-anim="zoomIn">
+                        <div class="mps-stat-top mps-counter" data-target="500" data-suffix="+">500+</div>
+                        <div class="mps-stat-bottom"><p class="mps-stat-label">Happy Parents</p></div>
                     </div>
                 </div>
-
-                <!-- Bento Item 5 -->
-                <div class="bento-item">
-                    <img src="https://images.unsplash.com/photo-1593113598332-cd288d649433?auto=format&fit=crop&w=600&q=80" alt="Volunteer distribution" />
-                    <div class="bento-overlay">
-                        <h6 class="mb-0 fw-bold">Weekend Ration & Nutrition Drive</h6>
+                <div class="col-lg-3 col-sm-6">
+                    <div class="mps-stat-card mps-animate" data-anim="zoomIn">
+                        <div class="mps-stat-top mps-counter" data-target="40" data-suffix="+">40+</div>
+                        <div class="mps-stat-bottom"><p class="mps-stat-label">Verified Teachers</p></div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-sm-6">
+                    <div class="mps-stat-card mps-animate" data-anim="zoomIn">
+                        <div class="mps-stat-top mps-counter" data-target="7" data-suffix="k+">7k+</div>
+                        <div class="mps-stat-bottom"><p class="mps-stat-label">Students</p></div>
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- =========================================================================
-         SECTION 7: UPCOMING EVENTS
-         ========================================================================= -->
-    <section class="section-padding bg-white">
+    <!-- 9. Life @ School (Gallery & Videos Tabs) -->
+    <section class="mps-life-section">
         <div class="container">
-            <div class="d-flex flex-wrap justify-content-between align-items-end mb-5">
-                <div>
-                    <div class="badge-nisha-pill accent">Get Involved</div>
-                    <h2 class="section-title">Upcoming Events & Gatherings</h2>
-                    <p class="section-subtitle mb-0">Join us in person to contribute your skills, time, and heart to direct social impact.</p>
+            <h2 class="mps-section-heading mps-animate" data-anim="fadeInUp">Life @ School</h2>
+            <div class="d-flex justify-content-center gap-3 mb-4">
+                <button type="button" class="mps-tab-btn active" data-tab="lifeGallery">Gallery</button>
+                <button type="button" class="mps-tab-btn" data-tab="lifeVideos">Videos</button>
+            </div>
+
+            <div id="lifeGallery" class="mps-tab-panel">
+                <div class="row g-3">
+                    <div class="col-lg-4 col-md-6"><div class="mps-gallery-item"><img src="images/8fbb7d65-713c-4c2c-99f6-a97d64c009cd.jpeg" alt="Campus Life 1" /></div></div>
+                    <div class="col-lg-4 col-md-6"><div class="mps-gallery-item"><img src="images/47b16e1c-4fd6-4216-9348-502639b4cdc2.jpeg" alt="Campus Life 2" /></div></div>
+                    <div class="col-lg-4 col-md-6"><div class="mps-gallery-item"><img src="images/a777700e-beba-4661-87aa-db3623482e18-scaled.jpeg" alt="Campus Life 3" /></div></div>
+                    <div class="col-lg-4 col-md-6"><div class="mps-gallery-item"><img src="images/ee397dbe-76a8-4805-9c33-5ef2e9c42562.jpeg" alt="Campus Life 4" /></div></div>
+                    <div class="col-lg-4 col-md-6"><div class="mps-gallery-item"><img src="images/905a2713-5fe3-4cc3-956a-c7c1ecbedb20-scaled.jpeg" alt="Campus Life 5" /></div></div>
+                    <div class="col-lg-4 col-md-6"><div class="mps-gallery-item"><img src="images/14a966f0-4fbd-4d11-858d-ff1d6c29ac62.jpeg" alt="Campus Life 6" /></div></div>
                 </div>
-                <div class="mt-3 mt-md-0">
-                    <a href="Events.aspx" class="btn-nisha-outline">
-                        <span>See All Events</span>
-                        <i class="bi bi-calendar-check"></i>
+            </div>
+
+            <div id="lifeVideos" class="mps-tab-panel" style="display: none;">
+                <div class="row g-4 justify-content-center">
+                    <div class="col-md-6">
+                        <div class="mps-video-card">
+                            <iframe src="https://www.youtube.com/embed/PuB25Wc64JU" title="Madhav Public School Video" allowfullscreen loading="lazy"></iframe>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 10. Get A Quick Enquiry + Updates & News -->
+    <section class="mps-enquiry-section">
+        <div class="container">
+            <div class="row g-5">
+                <div class="col-lg-6 mps-animate" data-anim="fadeInLeft">
+                    <div class="mps-enquiry-card">
+                        <h3>Get A Quick Enquiry</h3>
+                        <div class="mb-3">
+                            <label class="form-label small fw-semibold">Name</label>
+                            <asp:TextBox ID="txtName" runat="server" CssClass="form-control" placeholder="Name" />
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label small fw-semibold">Email</label>
+                            <asp:TextBox ID="txtEmail" runat="server" TextMode="Email" CssClass="form-control" placeholder="Email" />
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label small fw-semibold">Phone</label>
+                            <asp:TextBox ID="txtPhone" runat="server" CssClass="form-control" placeholder="Phone" />
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label small fw-semibold">Message</label>
+                            <asp:TextBox ID="txtMessage" runat="server" TextMode="MultiLine" Rows="4" CssClass="form-control" placeholder="Message" />
+                        </div>
+                        <asp:Button ID="btnEnquirySubmit" runat="server" Text="Send" CssClass="btn btn-secondary w-100 py-2 rounded-pill fw-semibold" OnClick="btnEnquirySubmit_Click" />
+                        <asp:Label ID="lblEnquiryStatus" runat="server" CssClass="d-block mt-3 small fw-semibold text-success" Visible="false" />
+                    </div>
+                </div>
+
+                <div class="col-lg-6 mps-animate" data-anim="fadeInRight">
+                    <h3 class="mps-section-heading text-start mb-4" style="font-size: 26px;">Updates &amp; News</h3>
+
+                    <a href="NewsAdmission1.aspx" class="mps-news-card">
+                        <img src="images/slider-3-300x200.jpeg" alt="Admission open for session 2027-28" />
+                        <div>
+                            <h6>Admission open for session 2027-&#8217;28</h6>
+                            <div class="mps-news-meta">
+                                <i class="fa-regular fa-calendar me-1"></i> Mar 19, 2025 &nbsp;
+                                <i class="fa-regular fa-clock me-1"></i> 12:30 pm
+                            </div>
+                        </div>
+                    </a>
+
+                    <a href="NewsAdmission2.aspx" class="mps-news-card">
+                        <img src="images/slider-3-300x200.jpeg" alt="Admission open for session 2027-28" />
+                        <div>
+                            <h6>Admission open for session 2027-&#8217;28</h6>
+                            <div class="mps-news-meta">
+                                <i class="fa-regular fa-calendar me-1"></i> Mar 19, 2025 &nbsp;
+                                <i class="fa-regular fa-clock me-1"></i> 12:25 pm
+                            </div>
+                        </div>
+                    </a>
+
+                    <a href="NewsAdmission3.aspx" class="mps-news-card">
+                        <img src="images/slider-3-300x200.jpeg" alt="Admission open for session 2027-28" />
+                        <div>
+                            <h6>Admission open for session 2027-&#8217;28</h6>
+                            <div class="mps-news-meta">
+                                <i class="fa-regular fa-calendar me-1"></i> Mar 19, 2025 &nbsp;
+                                <i class="fa-regular fa-clock me-1"></i> 9:05 am
+                            </div>
+                        </div>
                     </a>
                 </div>
             </div>
-
-            <div class="row g-4">
-                <!-- Event 1 -->
-                <div class="col-lg-4 col-md-6">
-                    <div class="nisha-card">
-                        <div class="nisha-card-img-wrap">
-                            <img src="https://images.unsplash.com/photo-1511632765486-a01980e01a18?auto=format&fit=crop&w=800&q=80" alt="Community Health Day" />
-                            <span class="nisha-card-badge status-upcoming"><i class="bi bi-calendar-event me-1"></i> 18 Oct 2026</span>
-                        </div>
-                        <div class="nisha-card-body">
-                            <span class="small text-muted mb-1 d-block"><i class="bi bi-geo-alt me-1 text-danger"></i>Community Hall, Civil Lines</span>
-                            <h4 class="nisha-card-title"><a href="Events.aspx">Free Mega Health & Eye Checkup Camp</a></h4>
-                            <p class="nisha-card-text">
-                                Free ophthalmologist consultations, free eye drops, and spectacles distribution for over 300 senior citizens.
-                            </p>
-                            <div class="nisha-card-footer">
-                                <a href="Events.aspx" class="btn btn-sm btn-nisha-outline w-100 justify-content-center">
-                                    <span>Event Details & RSVP</span>
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Event 2 -->
-                <div class="col-lg-4 col-md-6">
-                    <div class="nisha-card">
-                        <div class="nisha-card-img-wrap">
-                            <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=800&q=80" alt="Joy of Giving Week" />
-                            <span class="nisha-card-badge status-upcoming"><i class="bi bi-calendar-event me-1"></i> 05 Nov 2026</span>
-                        </div>
-                        <div class="nisha-card-body">
-                            <span class="small text-muted mb-1 d-block"><i class="bi bi-geo-alt me-1 text-danger"></i>Nisha Learning Center, Sector 4</span>
-                            <h4 class="nisha-card-title"><a href="Events.aspx">Joy of Giving: Stationery & Books Drive</a></h4>
-                            <p class="nisha-card-text">
-                                Drop off educational supplies, notebooks, crayons, and storybooks to equip our remedial learning branches.
-                            </p>
-                            <div class="nisha-card-footer">
-                                <a href="Events.aspx" class="btn btn-sm btn-nisha-outline w-100 justify-content-center">
-                                    <span>Event Details & RSVP</span>
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Event 3 -->
-                <div class="col-lg-4 col-md-6">
-                    <div class="nisha-card">
-                        <div class="nisha-card-img-wrap">
-                            <img src="https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?auto=format&fit=crop&w=800&q=80" alt="Green Earth Tree Drive" />
-                            <span class="nisha-card-badge status-upcoming"><i class="bi bi-calendar-event me-1"></i> 22 Nov 2026</span>
-                        </div>
-                        <div class="nisha-card-body">
-                            <span class="small text-muted mb-1 d-block"><i class="bi bi-geo-alt me-1 text-danger"></i>Riverfront Green Belt</span>
-                            <h4 class="nisha-card-title"><a href="Events.aspx">Community Green Cleanliness & Tree Drive</a></h4>
-                            <p class="nisha-card-text">
-                                Plant native fruit-bearing saplings and join an energetic morning volunteer cleanliness initiative.
-                            </p>
-                            <div class="nisha-card-footer">
-                                <a href="Events.aspx" class="btn btn-sm btn-nisha-outline w-100 justify-content-center">
-                                    <span>Event Details & RSVP</span>
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
         </div>
     </section>
 
-    <!-- =========================================================================
-         SECTION 8: VOLUNTEER CTA (PHOTOGRAPHIC BANNER)
-         ========================================================================= -->
-    <section class="section-padding bg-cream">
+    <!-- 11. Our Testimonials + 6 YouTube Video Testimonials -->
+    <section class="mps-testimonials-section">
         <div class="container">
-            <div class="volunteer-cta-banner">
-                <div class="row justify-content-center">
-                    <div class="col-lg-8">
-                        <span class="badge bg-warning text-dark px-3 py-2 rounded-pill fw-bold text-uppercase mb-3">
-                            <i class="bi bi-stars me-1"></i> Join The Movement
-                        </span>
-                        <h2 class="display-4 fw-bold text-white mb-3">Be the Reason Someone Smiles.</h2>
-                        <p class="lead text-white-50 mb-4">
-                            You do not need wealth to create meaningful change — your time, kindness, and professional skills can open doorways of hope for a young child or a struggling family.
-                        </p>
-                        <div class="d-flex flex-wrap justify-content-center gap-3">
-                            <a href="Volunteer.aspx" class="btn-nisha-accent">
-                                <i class="bi bi-person-plus-fill"></i>
-                                <span>Become a Volunteer</span>
-                            </a>
-                            <a href="Contact.aspx" class="btn-nisha-outline-white">
-                                <span>Talk to Volunteer Coordinator</span>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
+            <h2 class="mps-section-heading mps-animate" data-anim="fadeInUp">Our Testimonials</h2>
 
-    <!-- =========================================================================
-         SECTION 9: STORIES / UPDATES (EDITORIAL ARTICLES)
-         ========================================================================= -->
-    <section class="section-padding bg-white">
-        <div class="container">
-            <div class="section-header text-center">
-                <div class="badge-nisha-pill">Impact Chronicles</div>
-                <h2 class="section-title">Stories of Hope & Transformation</h2>
-                <p class="section-subtitle">
-                    Real narratives of perseverance, empowerment, and how community solidarity alters the trajectory of vulnerable families.
-                </p>
+            <div class="mb-5">
+                <div class="mps-test-slide mps-testimonial-quote">
+                    &#8220;Madhav Public School has provided my child with an incredible foundation in both academics and moral values. The teachers are caring and dedicated.&#8221;
+                    <div class="mps-testimonial-author">&#8212; Parent, Class VIII</div>
+                </div>
+                <div class="mps-test-slide mps-testimonial-quote" style="display: none;">
+                    &#8220;The focus on holistic development, discipline, and co-curricular activities makes Madhav Public School the best choice in Gorakhpur.&#8221;
+                    <div class="mps-testimonial-author">&#8212; Parent, Class X</div>
+                </div>
+                <div class="mps-test-slide mps-testimonial-quote" style="display: none;">
+                    &#8220;Regular communication with teachers and supportive mentorship has helped my daughter excel with confidence.&#8221;
+                    <div class="mps-testimonial-author">&#8212; Parent, Class XII</div>
+                </div>
+
+                <div class="mps-dots">
+                    <button type="button" class="mps-dot-btn mps-test-dot active" aria-label="Testimonial 1"></button>
+                    <button type="button" class="mps-dot-btn mps-test-dot" aria-label="Testimonial 2"></button>
+                    <button type="button" class="mps-dot-btn mps-test-dot" aria-label="Testimonial 3"></button>
+                </div>
             </div>
 
             <div class="row g-4">
-                <!-- Story 1 -->
-                <div class="col-lg-4 col-md-6">
-                    <div class="nisha-card">
-                        <div class="nisha-card-img-wrap">
-                            <img src="https://images.unsplash.com/photo-1542810634-71277d95dcbb?auto=format&fit=crop&w=800&q=80" alt="Meena's story" />
-                            <span class="nisha-card-badge">Education Story</span>
-                        </div>
-                        <div class="nisha-card-body">
-                            <span class="small text-muted mb-2 d-block"><i class="bi bi-clock me-1"></i> 5 Min Read &bull; Oct 2026</span>
-                            <h4 class="nisha-card-title"><a href="About.aspx">From Child Labor to Class Topper: Priya's Journey</a></h4>
-                            <p class="nisha-card-text">
-                                At 10, Priya was sorting scrap. Discover how our bridge school gave her pencil in hand, now excelling in 7th grade with honors.
-                            </p>
-                            <div class="nisha-card-footer">
-                                <a href="About.aspx" class="fw-bold text-success d-inline-flex align-items-center gap-1">
-                                    <span>Read Full Story</span> <i class="bi bi-arrow-right"></i>
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Story 2 -->
-                <div class="col-lg-4 col-md-6">
-                    <div class="nisha-card">
-                        <div class="nisha-card-img-wrap">
-                            <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=800&q=80" alt="Women sewing cooperative" />
-                            <span class="nisha-card-badge">Livelihood Story</span>
-                        </div>
-                        <div class="nisha-card-body">
-                            <span class="small text-muted mb-2 d-block"><i class="bi bi-clock me-1"></i> 4 Min Read &bull; Sep 2026</span>
-                            <h4 class="nisha-card-title"><a href="About.aspx">How 40 Rural Women Built a Self-Reliant Stitching Center</a></h4>
-                            <p class="nisha-card-text">
-                                Overcoming societal hesitations, these mothers now fulfill garment supply contracts and send their daughters to higher schools.
-                            </p>
-                            <div class="nisha-card-footer">
-                                <a href="About.aspx" class="fw-bold text-success d-inline-flex align-items-center gap-1">
-                                    <span>Read Full Story</span> <i class="bi bi-arrow-right"></i>
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Story 3 -->
-                <div class="col-lg-4 col-md-6">
-                    <div class="nisha-card">
-                        <div class="nisha-card-img-wrap">
-                            <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=800&q=80" alt="Healthcare in remote village" />
-                            <span class="nisha-card-badge">Healthcare Story</span>
-                        </div>
-                        <div class="nisha-card-body">
-                            <span class="small text-muted mb-2 d-block"><i class="bi bi-clock me-1"></i> 6 Min Read &bull; Aug 2026</span>
-                            <h4 class="nisha-card-title"><a href="About.aspx">Preventing Anemia in Rural Adolescent Girls</a></h4>
-                            <p class="nisha-card-text">
-                                Our community nutrition workshops and iron supplement camps reversed severe anemia for 280 girls across five rural clusters.
-                            </p>
-                            <div class="nisha-card-footer">
-                                <a href="About.aspx" class="fw-bold text-success d-inline-flex align-items-center gap-1">
-                                    <span>Read Full Story</span> <i class="bi bi-arrow-right"></i>
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
+                <div class="col-lg-4 col-md-6"><div class="mps-video-card"><iframe src="https://www.youtube.com/embed/TazwKCXsGHg" title="Student Testimonial 1" allowfullscreen loading="lazy"></iframe></div></div>
+                <div class="col-lg-4 col-md-6"><div class="mps-video-card"><iframe src="https://www.youtube.com/embed/rcUBzeyTf64" title="Student Testimonial 2" allowfullscreen loading="lazy"></iframe></div></div>
+                <div class="col-lg-4 col-md-6"><div class="mps-video-card"><iframe src="https://www.youtube.com/embed/xhRCHqSgJx4" title="Student Testimonial 3" allowfullscreen loading="lazy"></iframe></div></div>
+                <div class="col-lg-4 col-md-6"><div class="mps-video-card"><iframe src="https://www.youtube.com/embed/lMt9JekrbOE" title="Parent Testimonial 1" allowfullscreen loading="lazy"></iframe></div></div>
+                <div class="col-lg-4 col-md-6"><div class="mps-video-card"><iframe src="https://www.youtube.com/embed/nCxB8Nb3bMk" title="Parent Testimonial 2" allowfullscreen loading="lazy"></iframe></div></div>
+                <div class="col-lg-4 col-md-6"><div class="mps-video-card"><iframe src="https://www.youtube.com/embed/6v1dbgBZ5Mw" title="Parent Testimonial 3" allowfullscreen loading="lazy"></iframe></div></div>
             </div>
         </div>
     </section>
 
-    <!-- =========================================================================
-         SECTION 10: DONATE CTA
-         ========================================================================= -->
-    <section class="section-padding bg-cream">
+    <!-- 12. Affiliated to CBSE Banner -->
+    <section class="mps-cbse-banner" style="background-image: url('images/WhatsApp-Image-2024-06-27-at-10.45.31-AM-1024x768.jpeg');">
         <div class="container">
-            <div class="donate-cta-section text-center">
-                <div class="row justify-content-center">
-                    <div class="col-lg-8">
-                        <div class="badge-nisha-pill accent mb-3">Make An Impact Today</div>
-                        <h2 class="display-5 fw-bold mb-3">Your Support Can Change Lives.</h2>
-                        <p class="lead text-muted mb-4">
-                            Every rupee contributed translates into direct classroom books, clean drinking water, preventative medical kits, and dignified living. Join our community of compassionate patrons.
-                        </p>
-                        <div class="d-flex flex-wrap justify-content-center gap-3 align-items-center">
-                            <a href="Donate.aspx" class="btn-nisha-accent btn-lg px-4 py-3">
-                                <i class="bi bi-heart-fill"></i>
-                                <span>Donate Now (Demo Portal)</span>
-                            </a>
-                            <a href="OurWork.aspx" class="btn-nisha-outline btn-lg px-4 py-3">
-                                <span>See Where Money Goes</span>
-                            </a>
-                        </div>
-                        <div class="mt-4 text-muted small">
-                            <i class="bi bi-shield-check text-success me-1"></i> Transparent allocation &bull; 80G Tax Exemption Eligible &bull; Instant Receipt Generation
-                        </div>
-                    </div>
-                </div>
-            </div>
+            <h2 class="mps-animate" data-anim="fadeInUp">
+                Affiliated to CBSE (10+2) New Delhi<br />
+                Affiliation No.: 2131450
+            </h2>
+            <a href="Contact.aspx" class="mps-btn-red">Enroll your kid</a>
         </div>
     </section>
 
+    <!-- Automatic Admission Popup Modal -->
+    <div id="mpsAdmissionModal" class="mps-modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="mpsModalTitle">
+        <div class="mps-modal-box">
+            <button type="button" id="mpsModalClose" class="mps-modal-close" aria-label="Close">&times;</button>
+            <img src="images/slider-3-1024x683.jpeg" alt="Admission open for session 2027-28" />
+            <h3 id="mpsModalTitle" class="mps-modal-title">Admission open for session 2027&#8217;-28&#8217;</h3>
+            <a href="Admission.aspx" class="mps-btn-red">Register Now</a>
+        </div>
+    </div>
+</asp:Content>
+
+<asp:Content ID="ContentScripts" ContentPlaceHolderID="ScriptsContent" runat="server">
 </asp:Content>
