@@ -24,7 +24,7 @@
             <div class="row align-items-center g-5">
                 <div class="col-lg-6 mps-animate" data-anim="fadeInLeft">
                     <h3 class="mb-3 text-uppercase" style="font-weight: 800; color: #2f3c4c;">Vision</h3>
-                    <p class="mb-0" style="font-size: 15px; line-height: 1.85; color: #566476;">
+                    <p class="mb-0" style="font-size: 20px; line-height: 1.85; color: #566476;">
                         The vision of Madhav Public School is to become a leading educational institution recognized for academic excellence and innovative teaching methods. We aspire to create a nurturing and inclusive environment where every student can reach their full potential. Our goal is to cultivate lifelong learners equipped with critical thinking skills and a passion for knowledge. We are committed to developing responsible, ethical, and compassionate individuals who contribute positively to society. Ultimately, we aim to foster a community of learners who are prepared to meet the challenges of the future with confidence and integrity.
                     </p>
                 </div>
@@ -44,7 +44,7 @@
                 </div>
                 <div class="col-lg-6 mps-animate" data-anim="fadeInRight">
                     <h3 class="mb-3 text-uppercase" style="font-weight: 800; color: #2f3c4c;">Mission</h3>
-                    <p class="mb-0" style="font-size: 15px; line-height: 1.85; color: #566476;">
+                    <p class="mb-0" style="font-size: 20px; line-height: 1.85; color: #566476;">
                         Madhav Public School aims to provide high-quality education that fosters academic excellence and critical thinking. We are dedicated to the holistic development of students, focusing on their physical, emotional, and social well-being. Our mission is to instill strong moral values and a sense of responsibility, preparing students to be ethical and responsible citizens. We embrace innovative teaching methods and technologies to enhance the learning experience and encourage creativity. Additionally, we encourage community engagement and active participation in community service to promote social responsibility and empathy among students.
                     </p>
                 </div>
